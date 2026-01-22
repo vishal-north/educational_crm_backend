@@ -1,0 +1,57 @@
+{
+  "name": "educational-crm-backend",
+  "version": "1.0.0",
+  "description": "Educational CRM backend API for managing student recruitment processes",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "seed:admin": "node src/utils/seedAdmin.js",
+    "seed:countries-intakes": "node src/scripts/seedCountriesIntakes.js",
+    "seed:ops-manager": "node src/scripts/seedOperationsManager.js",
+    "link:agents": "node src/scripts/linkApplicationsToAgents.js",
+    "create:commissions": "node src/scripts/createMissingCommissions.js",
+    "migrate:courses": "node src/scripts/migrateCoursesTemplate.js courses",
+    "migrate:countries": "node src/scripts/migrateCoursesTemplate.js countries",
+    "migrate:all": "node src/scripts/migrateCoursesTemplate.js all",
+    "indexes:create": "node src/scripts/manageIndexes.js create",
+    "indexes:drop": "node src/scripts/manageIndexes.js drop",
+    "indexes:list": "node src/scripts/manageIndexes.js list",
+    "indexes:recreate": "node src/scripts/manageIndexes.js recreate"
+  },
+  "keywords": [
+    "crm",
+    "education",
+    "api",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.2.1",
+    "express-slow-down": "^3.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "node-cron": "^4.2.1",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "fast-check": "^4.5.3",
+    "jest": "^30.2.0",
+    "mongodb-memory-server": "^11.0.1",
+    "nodemon": "^3.0.2"
+  }
+}
